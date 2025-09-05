@@ -1,0 +1,37 @@
+¿Cuál es el punto más débil de PGP?
+
+El punto más débil de PGP es la contraseña (passphrase) de la clave privada.
+Aunque el sistema de cifrado sea fuerte, si la passphrase es débil o se comparte de manera insegura, cualquier persona que la obtenga puede usar la clave privada y comprometer la seguridad de todos los mensajes y firmas digitales. En resumen, la seguridad depende mucho de la fortaleza y resguardo de esa contraseña.
+
+
+
+ ¿Cuándo es conveniente utilizar solamente cifrado simétrico?
+
+El cifrado simétrico es conveniente cuando:
+
+El archivo es personal o no necesita ser compartido con otras personas.
+
+Existe un canal seguro para compartir la clave de manera directa.
+
+Se busca rapidez porque el cifrado simétrico es computacionalmente más eficiente que el asimétrico.
+Un ejemplo práctico sería cifrar un respaldo personal o información que solo el mismo usuario va a volver a descifrar.
+
+
+ ¿En qué consiste el ciclo de vida del desarrollo de software seguro (SSDLC)?
+
+El SSDLC consiste en aplicar la seguridad en todas las etapas del desarrollo de software:
+
+Requisitos  Definir qué medidas de seguridad necesita el sistema desde el inicio.
+
+Diseño Incorporar principios de arquitectura segura y anticipar posibles amenazas.
+
+Implementación Programar siguiendo buenas prácticas de seguridad.
+
+Pruebas Realizar pruebas específicas para detectar vulnerabilidades antes de liberar el software.
+
+Despliegue Configurar de forma segura el entorno de producción.
+
+Mantenimiento Monitorear, actualizar y corregir vulnerabilidades que aparezcan con el tiempo.
+
+
+
